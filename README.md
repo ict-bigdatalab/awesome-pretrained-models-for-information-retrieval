@@ -472,6 +472,7 @@
 - [Large Language Models can Accurately Predict Searcher Preferences.](https://arxiv.org/pdf/2309.10621.pdf) *Paul Thomas et.al.* Arxiv 2023.
 - [RankZephyr: Effective and Robust Zero-Shot Listwise Reranking is a Breeze!](https://arxiv.org/pdf/2312.02724.pdf) *Ronak Pradeep et.al.*  Arxiv 2023.
 - [Rank-without-GPT: Building GPT-Independent Listwise Rerankers on Open-Source Large Language Models.](https://arxiv.org/pdf/2312.02969.pdf) *Xinyu Zhang et.al.* Arxiv 2023.
+- [CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring.](https://arxiv.org/abs/2606.11700) *Xuan Lu et al.* arXiv 2026.
 
 
 #### LLM for Generative Retrieval
